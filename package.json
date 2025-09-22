@@ -1,0 +1,22 @@
+{
+"name": "ads-sjsu-auth",
+"version": "1.0.0",
+"description": "ADS-SJSU auth demo with Express, express-session, EJS, and Bootstrap",
+"main": "server.js",
+"scripts": {
+"start": "node server.js",
+"dev": "nodemon server.js"
+},
+"keywords": ["express", "session", "ads-sjsu", "bootstrap", "ejs"],
+"author": "",
+"license": "MIT",
+"dependencies": {
+"ejs": "^3.1.10",
+"express": "^4.19.2",
+"express-session": "^1.17.3",
+"morgan": "^1.10.0"
+},
+"devDependencies": {
+"nodemon": "^3.1.0"
+}
+}
